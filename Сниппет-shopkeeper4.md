@@ -17,7 +17,7 @@
 * **filters** - вывод фильтров.
 * **pagination** - постраничная навигация.
 * **breadcrumbs** - хлебные крошки.
-* **render_placeholder_array** - вывод списка из массива, который находится в ``$modx-placeholders``.
+* **render_placeholder_array** - вывод списка из массива, который находится в ``$modx->placeholders``.
 
 ### Параметры для действия "pagination"
 * ``pageNavOuterTpl`` - код шаблона для обертки списка страниц.
