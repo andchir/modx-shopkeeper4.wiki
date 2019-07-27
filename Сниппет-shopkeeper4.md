@@ -80,4 +80,14 @@
 &pagination_pageSkippedTpl=`<li class="page-item disabled"><a class="page-link" href="#" tabindex="-1">...</a></li>`
 &pagination_toPlaceholder=`pagination`
 ]]
+
+[[+breadcrumbs]]
+
+...
+[[+filters]]
+
+...
+[[+products]]
+
+[[+pagination]]
 ~~~
