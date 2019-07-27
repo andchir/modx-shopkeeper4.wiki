@@ -10,7 +10,7 @@ Snippet to display categories, products, filters, bread crumbs, etc. from the Mo
 
 ## Examples of using
 
-Displays catalog categories and save value to the placeholder "topmenu". The output is cached for all pages once (option ``cacheKey``).
+Displays catalog categories with saving the value in the ``topmenu`` placeholder. The output is cached for all pages once (``cacheKey`` option).
 ~~~
 [[!shopkeeper4?
 &action=`categories`
