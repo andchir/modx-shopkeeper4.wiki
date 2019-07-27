@@ -19,7 +19,7 @@
 * **breadcrumbs** - хлебные крошки.
 * **render_placeholder_array** - вывод списка из массива, который находится в ``$modx-placeholders``.
 
-### Параметры для действия "pagination" - постраничная навигация
+### Параметры для действия "pagination"
 * ``pageNavOuterTpl`` - код шаблона для обертки списка страниц.
 * ``pagePrevTpl`` - шаблон ссылки на предыдущую страницу.
 * ``pageNextTpl`` - шаблон ссылки на следующую страницу.
@@ -47,4 +47,37 @@
         <a class="nav-link" href="[[~4]]">Контакты</a>
     </li>
 </ul>
+~~~
+
+***
+
+Несколько действий в одном вызове сниппета
+~~~
+[[!shopkeeper4?
+&action=`categories,breadcrumbs,products,filters,pagination`
+
+&categories_outerTpl=`0`
+&categories_toPlaceholder=`topmenu`
+&categories_cacheKey=`cache_topmenu`
+&categories_rowTpl=`shk4_menuRowTpl`
+
+&breadcrumbs_tpl=`shk4_breadcrumbs`
+&breadcrumbs_toPlaceholder=`breadcrumbs`
+
+&products_toPlaceholder=`products`
+&products_rowTpl=`shk4_productsRowTpl`
+
+&filters_rowTpl=`shk4_filterBlockTpl`
+&filters_outerTpl=`shk4_filterOuterTpl`
+&filters_toPlaceholder=`filters`
+&filters_cacheKey=`catalog_filters[[*id]]`
+
+&pagination_pageNavOuterTpl=`<div><ul class="pagination pagination-rounded">[[+wrapper]]</ul></div>`
+&pagination_pagePrevTpl=`<li class="page-item"><a class="page-link" href="[[+href]]"><span aria-hidden="true">&laquo;</span></a></li>`
+&pagination_pageNextTpl=`<li class="page-item"><a class="page-link" href="[[+href]]"><span aria-hidden="true">&raquo;</span></a></li>`
+&pagination_pageNavTpl=`<li class="page-item"><a class="page-link" href="[[+href]]">[[+pageNo]]</a></li>`
+&pagination_pageActiveTpl=`<li class="page-item active"><a class="page-link" href="[[+href]]">[[+pageNo]]</a></li>`
+&pagination_pageSkippedTpl=`<li class="page-item disabled"><a class="page-link" href="#" tabindex="-1">...</a></li>`
+&pagination_toPlaceholder=`pagination`
+]]
 ~~~
