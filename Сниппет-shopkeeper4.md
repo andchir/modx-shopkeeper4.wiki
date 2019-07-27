@@ -20,7 +20,7 @@
 &rowTpl=`shk4_menuRowTpl`
 ]]
 
-<ul class="dots-menu">
+<ul class="top-menu">
     [[+topmenu]]
     <li class="nav-item [[*id:eq=`4`:then=`active`:else=``]]">
         <a class="nav-link" href="[[~4]]">Контакты</a>
