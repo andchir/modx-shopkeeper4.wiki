@@ -4,7 +4,7 @@ Snippet to display categories, products, filters, bread crumbs, etc. from the Mo
 
 ## Options
 
-* ``action`` - action. Possible values: ``categories, products, filters, pagination, breadcrumbs, render_placeholder_array``. Default: ``products``.
+* ``action`` - action. Possible values: ``categories, products, filters, pagination, breadcrumbs, render_placeholder_array``. You can specify multiple actions separated by commas. Default: ``products``.
 * ``rowTpl`` - the name of the chunk of a single item.
 * ``outerTpl`` - the name of the wrapper chunk for the list of items. In this chunk, there is usually a placeholder ``[[+wrapper]]``, which lists the elements.
 
