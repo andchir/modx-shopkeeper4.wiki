@@ -7,6 +7,8 @@ Snippet to display categories, products, filters, bread crumbs, etc. from the Mo
 * ``action`` - action. Possible values: ``categories, products, filters, pagination, breadcrumbs, render_placeholder_array``. You can specify multiple actions separated by commas. Default: ``products``.
 * ``rowTpl`` - the name of the chunk of a single item.
 * ``outerTpl`` - the name of the wrapper chunk for the list of items. In this chunk, there is usually a placeholder ``[[+wrapper]]``, which lists the elements.
+* ``cacheKey`` - cache key name. If specified, the snippet output is cached for all pages where this key is used. You can use other placeholders to create a key, for example, `` &cacheKey=`catalog_filters[[*id]]` ``.
+* ``toPlaceholder`` - placeholder name for output.
 
 ## Examples of using
 
@@ -26,4 +28,45 @@ Displays catalog categories with saving the value in the ``topmenu`` placeholder
         <a class="nav-link" href="[[~4]]">Contacts</a>
     </li>
 </ul>
+~~~
+
+Multiple actions in one snippet call
+~~~
+[[!shopkeeper4?
+&action=`categories,breadcrumbs,products,filters,pagination`
+
+&categories_outerTpl=`0`
+&categories_toPlaceholder=`topmenu`
+&categories_cacheKey=`cache_topmenu`
+&categories_rowTpl=`shk4_menuRowTpl`
+
+&breadcrumbs_tpl=`shk4_breadcrumbs`
+&breadcrumbs_toPlaceholder=`breadcrumbs`
+
+&products_toPlaceholder=`products`
+&products_rowTpl=`shk4_productsRowTpl`
+
+&filters_rowTpl=`shk4_filterBlockTpl`
+&filters_outerTpl=`shk4_filterOuterTpl`
+&filters_toPlaceholder=`filters`
+&filters_cacheKey=`catalog_filters[[*id]]`
+
+&pagination_pageNavOuterTpl=`<div><ul class="pagination pagination-rounded">[[+wrapper]]</ul></div>`
+&pagination_pagePrevTpl=`<li class="page-item"><a class="page-link" href="[[+href]]"><span aria-hidden="true">&laquo;</span></a></li>`
+&pagination_pageNextTpl=`<li class="page-item"><a class="page-link" href="[[+href]]"><span aria-hidden="true">&raquo;</span></a></li>`
+&pagination_pageNavTpl=`<li class="page-item"><a class="page-link" href="[[+href]]">[[+pageNo]]</a></li>`
+&pagination_pageActiveTpl=`<li class="page-item active"><a class="page-link" href="[[+href]]">[[+pageNo]]</a></li>`
+&pagination_pageSkippedTpl=`<li class="page-item disabled"><a class="page-link" href="#" tabindex="-1">...</a></li>`
+&pagination_toPlaceholder=`pagination`
+]]
+
+[[+breadcrumbs]]
+
+...
+[[+filters]]
+
+...
+[[+products]]
+
+[[+pagination]]
 ~~~
