@@ -1,5 +1,7 @@
 # Shopkeeper 4 for MODX CMS
 
 Русский
+* [Сниппет shopkeeper4](https://github.com/andchir/modx-shopkeeper4/wiki/Сниппет-shopkeeper4)
 
 English
+* [Snippet shopkeeper4](https://github.com/andchir/modx-shopkeeper4/wiki/Snippet-shopkeeper4)
