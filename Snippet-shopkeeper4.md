@@ -29,6 +29,24 @@ Snippet to display categories, products, filters, bread crumbs, etc. from the Mo
 * ``queryPrefix`` - prefix for parameters from the browser's query string. The default is an empty string.
 * ``skip`` - the number of skipping products (optional).
 
+### Parameters for the action "categories"
+* ``activeClassName`` - CSS clas name of the current page. Default: ``active``.
+
+### Parameters for the action "pagination"
+* ``pageNavOuterTpl`` - template code for the wrapper page list.
+* ``pagePrevTpl`` - template link to the previous page.
+* ``pageNextTpl`` - template link to the next page.
+* ``pageNavTpl`` - page link template.
+* ``pageActiveTpl`` - current page template.
+* ``pageSkippedTpl`` - page skip template (if there are many pages, some of them are skipped).  
+
+See pager navigation example below.
+
+## Placeholders in the template of the page where the snippet **shopkeeper4** is called
+
+* ``[[!+products_total]]`` - The total number of products when using the "products" action.
+* ``[[!+shk4.queryCount]]`` - The number of requests to the MongoDB database.
+
 ## Examples of using
 
 Displays catalog categories with saving the value in the ``topmenu`` placeholder. The output is cached for all pages once (``cacheKey`` option).
