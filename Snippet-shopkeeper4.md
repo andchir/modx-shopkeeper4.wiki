@@ -47,6 +47,22 @@ See pager navigation example below.
 * ``[[!+products_total]]`` - The total number of products when using the "products" action.
 * ``[[!+shk4.queryCount]]`` - The number of requests to the MongoDB database.
 
+## Templates with iteration of an array of elements
+
+For some actions, a template can be used that contains tags for iterating the array elements.
+Example (bread crumb output):
+~~~
+<div class="btn-group btn-breadcrumb mb-3">
+    <a href="/" class="btn btn-secondary">
+        <i class="icon-home"></i>
+    </a>
+    <!-- for -->
+    <a href="[[+uri]]" class="btn btn-secondary">[[+title]]</a>
+    <!-- endfor -->
+</div>
+~~~
+This example uses the ``Shopkeeper4 :: renderTemplate ()`` method, which separates the block inside the ``<!-- for -->`` and ``<!-- endfor -->`` tags for use as a template single array element.
+
 ## Examples of using
 
 Displays catalog categories with saving the value in the ``topmenu`` placeholder. The output is cached for all pages once (``cacheKey`` option).
