@@ -4,3 +4,9 @@
 # Системные события
 
 Плагин использует следующие системные события: ``OnHandleRequest, OnPageNotFound``
+
+# Параметры плагина
+
+* ``catalogTemplateId`` - ID шаблона страницы каталога товаров.
+* ``catalogRootTemplateId`` - ID шаблона корневой категории каталога товаров.
+* ``contentPageTemplateId`` - ID шаблона страницы товара.
