@@ -30,6 +30,8 @@ Displays catalog categories with saving the value in the ``topmenu`` placeholder
 </ul>
 ~~~
 
+***
+
 Multiple actions in one snippet call
 ~~~
 [[!shopkeeper4?
