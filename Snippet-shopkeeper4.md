@@ -9,6 +9,8 @@ Snippet to display categories, products, filters, bread crumbs, etc. from the Mo
 * ``outerTpl`` - the name of the wrapper chunk for the list of items. In this chunk, there is usually a placeholder ``[[+wrapper]]``, which lists the elements.
 * ``cacheKey`` - cache key name. If specified, the snippet output is cached for all pages where this key is used. You can use other placeholders to create a key, for example, `` &cacheKey=`catalog_filters[[*id]]` ``.
 * ``toPlaceholder`` - placeholder name for output.
+* ``debug`` - debug mode.
+* ``tpl`` - the name of the chunk that contains the templates for the list item and the wrapper. Actions - breadcrumbs, render_placeholder_array. See sample template below.
 
 ## Examples of using
 
