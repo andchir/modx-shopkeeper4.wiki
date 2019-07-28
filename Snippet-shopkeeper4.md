@@ -68,5 +68,6 @@ Multiple actions in one snippet call
 ...
 [[+products]]
 
+...
 [[+pagination]]
 ~~~
