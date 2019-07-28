@@ -115,5 +115,6 @@
 ...
 [[+products]]
 
+...
 [[+pagination]]
 ~~~
