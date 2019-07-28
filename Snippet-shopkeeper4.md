@@ -21,6 +21,14 @@ Snippet to display categories, products, filters, bread crumbs, etc. from the Mo
 * **breadcrumbs** - bread crumbs.
 * **render_placeholder_array** - list output from array which is in ``$modx->placeholders``.
 
+### Parameters for the action "products"
+* ``parent`` - ID of the category from which you want to display products. The default is the current category.
+* ``totalPlaceholder`` - placeholder name to display the total number of items found. Default: ``products_total``.
+* ``limit`` - maximum number of items. The default is the first number of the system setting ``shopkeeper4.catalog_page_size``.
+* ``orderBy`` - products sorting options. The default value is taken from the system setting ``shopkeeper4.catalog_default_order_by``. Example value: ``title_asc``.
+* ``queryPrefix`` - prefix for parameters from the browser's query string. The default is an empty string.
+* ``skip`` - the number of skipping products (optional).
+
 ## Examples of using
 
 Displays catalog categories with saving the value in the ``topmenu`` placeholder. The output is cached for all pages once (``cacheKey`` option).
