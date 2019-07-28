@@ -61,7 +61,7 @@ Example (bread crumb output):
     <!-- endfor -->
 </div>
 ~~~
-This example uses the ``Shopkeeper4 :: renderTemplate ()`` method, which separates the block inside the ``<!-- for -->`` and ``<!-- endfor -->`` tags for use as a template single array element.
+This example uses the ``Shopkeeper4::renderTemplate()`` method, which separates the block inside the ``<!-- for -->`` and ``<!-- endfor -->`` tags for use as a template single array element.
 
 ## Examples of using
 
