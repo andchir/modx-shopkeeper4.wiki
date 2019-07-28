@@ -7,6 +7,6 @@
 
 # Параметры плагина
 
-* ``catalogCategoryTemplateId`` - ID шаблона страницы каталога товаров.
+* ``catalogCategoryTemplateId`` - ID шаблона страницы категории каталога товаров.
 * ``catalogRootTemplateId`` - ID шаблона корневой категории каталога товаров.
 * ``contentPageTemplateId`` - ID шаблона страницы товара.
