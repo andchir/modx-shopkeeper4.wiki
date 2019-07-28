@@ -12,6 +12,15 @@ Snippet to display categories, products, filters, bread crumbs, etc. from the Mo
 * ``debug`` - debug mode.
 * ``tpl`` - the name of the chunk that contains the templates for the list item and the wrapper. Actions - breadcrumbs, render_placeholder_array. See sample template below.
 
+## Actions
+
+* **categories** - output catalog categories.
+* **products** - output catalog items.
+* **filters** - output filters.
+* **pagination** - page navigation.
+* **breadcrumbs** - bread crumbs.
+* **render_placeholder_array** - list output from array which is in ``$modx->placeholders``.
+
 ## Examples of using
 
 Displays catalog categories with saving the value in the ``topmenu`` placeholder. The output is cached for all pages once (``cacheKey`` option).
