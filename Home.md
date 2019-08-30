@@ -3,7 +3,7 @@
 Русский
 * [Сниппет shopkeeper4](https://github.com/andchir/modx-shopkeeper4/wiki/Сниппет-shopkeeper4)
 * [Плагин shopkeeper4](https://github.com/andchir/modx-shopkeeper4/wiki/Плагин-shopkeeper4)
-* [Сниппет shoppingCart (корзина-покупок)](https://github.com/andchir/modx-shopkeeper4/wiki/Сниппет-shoppingCart--(корзина-покупок))
+* [Корзина покупок. Сниппет shoppingCart](https://github.com/andchir/modx-shopkeeper4/wiki/Корзина-покупок.-Сниппет-shoppingCart)
 
 English
 * [Snippet shopkeeper4](https://github.com/andchir/modx-shopkeeper4/wiki/Snippet-shopkeeper4)
