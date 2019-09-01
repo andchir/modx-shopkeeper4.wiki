@@ -11,3 +11,46 @@ A universal snippet for creating a shopping cart in an online store. Also, a sni
 * **currency** - Currency of goods.
 * **lifeTime** - The lifetime of the cart data in the database in seconds. Default: 172800 (48 hours).
 * **contentType** - The name of the content type.
+
+Example HTML-code of the product form for adding to the cart:
+~~~
+<div class="shk-item">
+    <form id="shk-form" action="[[~6]]" method="post">
+        <input type="hidden" name="item_id" value="[[*id]]">
+        <!-- Field "category_id" is needed only for Shopkeeper4 -->
+        <input type="hidden" name="category_id" value="[[*parent]]">
+        <div>
+            <div class="my-3">
+                [[*description]]
+            </div>
+            <div class="my-3">
+                Price:
+                <span class="big shk-price">[[*price:numFormat]]</span>
+                <span class="shk-currency">[[+shk4.currency]]</span>
+            </div>
+            <div class="my-3">
+                <input type="number" class="form-control d-inline-block text-center mr-2" value="1" min="1" step="1" name="count" style="width: 100px;">
+                <button type="submit" class="btn btn-primary" name="submit_button">
+                    Add tot cart
+                </button>
+            </div>
+        </div>
+    </form>
+</div>
+~~~
+
+Snippet call example:
+~~~
+[[!shoppingCart?
+&action=`print`
+&contentType=`shop`
+&rowTpl=`shoppingCart_rowTpl`
+&outerTpl=`shoppingCart_outerTpl`
+&emptyTpl=`shoppingCart_emptyTpl`
+]]
+~~~
+Calling a snippet with a property set (recommended):
+~~~
+[[!shoppingCart@shoppingCartFull]]
+~~~
+
