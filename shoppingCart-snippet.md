@@ -101,7 +101,7 @@ A plugin that generates product data from the MODX resource. For the price, you 
 
 Events: **OnShoppingCartAddProduct**, **OnShoppingCartCheckoutSave**.
 
-Parameters:
+Properties:
 * **tvNamePrice** - The name of the additional field (TV) for the price of the product. Default: "price".
 
 
