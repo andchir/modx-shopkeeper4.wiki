@@ -96,5 +96,13 @@ Plugin that generates product data from MongoDB database [Shopkeeper4 applicatio
 
 Events: **OnShoppingCartAddProduct**, **OnShoppingCartCheckoutSave**.
 
+## shoppingCartModResource plugin
+A plugin that generates product data from the MODX resource. For the price, you can use an additional field (TV). If you use MODX resources (documents) as products, make sure that this plugin is activated.
+
+Events: **OnShoppingCartAddProduct**, **OnShoppingCartCheckoutSave**.
+
+Parameters:
+* **tvNamePrice** - The name of the additional field (TV) for the price of the product. Default: "price".
+
 
 
