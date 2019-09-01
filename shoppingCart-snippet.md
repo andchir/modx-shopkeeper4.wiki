@@ -75,3 +75,26 @@ Calling a snippet with a property set (recommended):
 * ``[[+index]]`` - Row index (от 0).
 * ``[[+num]]`` - Row number (от 1).
 
+### Placeholders available in the template in which the "shoppingCart" snippet is called
+
+* ``[[+shopping_cart.price_total]]`` 
+* ``[[+shopping_cart.items_total]]`` 
+* ``[[+shopping_cart.items_unique_total]]`` 
+* ``[[+shopping_cart.delivery_price]]`` 
+* ``[[+shopping_cart.delivery_name]]`` 
+* ``[[+shopping_cart.ids]]`` 
+
+## shoppingCart plugin
+
+The plugin removes obsolete shopping carts from the database when the MODX cache is cleared, and also saves the user ID in the cart data during authorization.
+
+Events: **OnCacheUpdate**, **OnWebLogin**.
+
+## shoppingCartShopkeeper4 plugin
+
+
+
+Events: **OnShoppingCartAddProduct**, **OnShoppingCartCheckoutSave**.
+
+
+
