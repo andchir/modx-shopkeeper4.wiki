@@ -92,7 +92,7 @@ Events: **OnCacheUpdate**, **OnWebLogin**.
 
 ## shoppingCartShopkeeper4 plugin
 
-
+Plugin that generates product data from MongoDB database [Shopkeeper4 application](https://github.com/andchir/shopkeeper4). The plugin is also used to save order data to the MongoDB database. To display a list of products on the catalog page, you can use [Shopkeeper4 snippet](https://modx.com/extras/package/shopkeeper4integration).
 
 Events: **OnShoppingCartAddProduct**, **OnShoppingCartCheckoutSave**.
 
