@@ -54,3 +54,11 @@ Calling a snippet with a property set (recommended):
 [[!shoppingCart@shoppingCartFull]]
 ~~~
 
+### Placeholders in "outerTpl" chunk
+
+* ``[[+wrapper]]`` - HTML code with a list of products (chunk "rowTpl").
+* ``[[+priceTotal]]`` - The total price of the items in the cart.
+* ``[[+countTotal]]`` - The total number of items in the cart.
+* ``[[+countTotalUnique]]`` - The total number of unique items in the cart.
+* ``[[+currency]]`` - currency.
+
