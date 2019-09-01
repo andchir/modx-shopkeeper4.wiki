@@ -54,11 +54,24 @@ Calling a snippet with a property set (recommended):
 [[!shoppingCart@shoppingCartFull]]
 ~~~
 
-### Placeholders in "outerTpl" chunk
+### Placeholders in chunk "outerTpl"
 
 * ``[[+wrapper]]`` - HTML code with a list of products (chunk "rowTpl").
 * ``[[+priceTotal]]`` - The total price of the items in the cart.
 * ``[[+countTotal]]`` - The total number of items in the cart.
 * ``[[+countTotalUnique]]`` - The total number of unique items in the cart.
 * ``[[+currency]]`` - currency.
+
+### Placeholders in chunk "rowTpl"
+
+* ``[[+item_id]]`` - Product identifier.
+* ``[[+title]]`` - Product name.
+* ``[[+name]]`` - The alias of the product.
+* ``[[+uri]]`` - URI address of the product.
+* ``[[+count]]`` - The number of units of one product.
+* ``[[+price]]`` - Price.
+* ``[[+priceTotal]]`` - The total price, including the price of product parameters.
+* ``[[+options.x]]`` - Any parameter from the array "options". Example for ``$options['color']``: ``[[+options.color]]``.
+* ``[[+index]]`` - Row index (от 0).
+* ``[[+num]]`` - Row number (от 1).
 
