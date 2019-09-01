@@ -8,3 +8,4 @@
 English
 * [Snippet shopkeeper4](https://github.com/andchir/modx-shopkeeper4/wiki/Snippet-shopkeeper4)
 * [Plugin shopkeeper4](https://github.com/andchir/modx-shopkeeper4/wiki/Plugin-shopkeeper4)
+* [shoppingCart snippet](https://github.com/andchir/modx-shopkeeper4/wiki/shoppingCart-snippet)
