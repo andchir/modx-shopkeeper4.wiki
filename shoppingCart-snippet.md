@@ -2,6 +2,9 @@
 
 A universal snippet for creating a shopping cart in an online store. Also, a snippet can be used to temporarily store any data, for example, favorites functionality, etc. Data is saved to the database, you can configure the storage time. You can control the addition of goods to the cart and edit the contents using JavaScript functions (without dependencies).
 
+Пакет в репозитории MODX:  
+https://modx.com/extras/package/shoppingcart
+
 ## Snippet options shoppingCart
 
 * **rowTpl** - The name of the chunk of the cart contents row.
