@@ -22,6 +22,7 @@ Example HTML-code of the product form for adding to the cart:
         <input type="hidden" name="item_id" value="[[*id]]">
         <!-- Field "category_id" is needed only for Shopkeeper4 -->
         <input type="hidden" name="category_id" value="[[*parent]]">
+        <input type="hidden" name="type" value="shop">
         <div>
             <div class="my-3">
                 [[*description]]
@@ -41,6 +42,8 @@ Example HTML-code of the product form for adding to the cart:
     </form>
 </div>
 ~~~
+
+If there is a field in the form ``<input type="hidden" name="type" value="shop">``, then the value of the parameter "contentType" is taken from this field.
 
 Snippet call example:
 ~~~
